@@ -71,6 +71,14 @@
   "originalStatic": [],
   "sha256": "9b39c90558ca7539980ea9a3ac7312563722688ae5ec023668007bfaace6f117"
  },
+ "aipom": {
+  "bytes": 779047,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/aipom.dat",
+  "originalStatic": [],
+  "sha256": "9bde165d34d8e0dffe5eff4ca0c7f89a3f6a9e2a0899ae50b735bff89da36952"
+ },
  "alakazam": {
   "bytes": 761486,
   "distinctShiny": true,
@@ -167,6 +175,14 @@
   "originalStatic": [],
   "sha256": "fe9987b521829165324725859592a6304b8f08d2010449a12acd0c2c93496dbd"
  },
+ "alomomola": {
+  "bytes": 601044,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/alomomola.dat",
+  "originalStatic": [],
+  "sha256": "480bfac9fcd01b428e8e47c3e2d3fe2926fe6b7e73ecce7a36e7a69422a15753"
+ },
  "altaria": {
   "bytes": 888184,
   "distinctShiny": true,
@@ -183,6 +199,14 @@
   "originalStatic": [],
   "sha256": "17805932e0ee37902f477a03cf3d32f53a0d2ea4bebfb16c1bfdbd16792c0d69"
  },
+ "ambipom": {
+  "bytes": 1103285,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/ambipom.dat",
+  "originalStatic": [],
+  "sha256": "1a4a3f1b90b0e46cb3a9c36f8cf70abe55027a208f9a1e6527ca0c7ef13edf04"
+ },
  "amoonguss": {
   "bytes": 397823,
   "distinctShiny": true,
@@ -190,6 +214,14 @@
   "file": "pokemon/amoonguss.dat",
   "originalStatic": [],
   "sha256": "43c4fedc20bc8a35037565c69345141d0e244f45edc889e1919531d1c98f2fec"
+ },
+ "ampharos": {
+  "bytes": 778095,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/ampharos.dat",
+  "originalStatic": [],
+  "sha256": "d9a32f6dcbb44bc629de9ed2441463f22b63d7b803a1088dec1844987b4fc559"
  },
  "annihilape": {
   "bytes": 2430811,
@@ -239,6 +271,14 @@
   "originalStatic": [],
   "sha256": "20bbf6bca7175dfe1786a5c7197b8223a07983ea853de29bf4a8ec5ad7c05a47"
  },
+ "arbok": {
+  "bytes": 658211,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/arbok.dat",
+  "originalStatic": [],
+  "sha256": "0edc69005a09989fd1f400fb59aaf771334fe115f509bad03f8db06f625db028"
+ },
  "arboliva": {
   "bytes": 2527235,
   "distinctShiny": true,
@@ -254,6 +294,22 @@
   "file": "pokemon/arcanine.dat",
   "originalStatic": [],
   "sha256": "827b12261bbebd77691519a183adcb2be7ddc5c23cf6eea2da127632694c73b8"
+ },
+ "arcanine-hisui": {
+  "bytes": 1350338,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/arcanine-hisui.dat",
+  "originalStatic": [],
+  "sha256": "875cad483cb8b5417820792fadf4435548ddb9bdc8ecb2787a77cc453791a1c4"
+ },
+ "arceus": {
+  "bytes": 1007256,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/arceus.dat",
+  "originalStatic": [],
+  "sha256": "6d69c3e07d2f5a5862591537bbc01c1f8a08210f812823ef9393f430f95e8a75"
  },
  "archaludon": {
   "bytes": 1466647,
@@ -302,6 +358,14 @@
   "file": "pokemon/arctozolt.dat",
   "originalStatic": [],
   "sha256": "338a4e0eab63b2c8e6c48fcb8438769244fab4c60b9eb136f9c657a9162f2fe2"
+ },
+ "ariados": {
+  "bytes": 580941,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/ariados.dat",
+  "originalStatic": [],
+  "sha256": "74915bd8dff5db5d5c13cc140ee4aa11c9c290c91f96f239d495dd3ebac67c68"
  },
  "armaldo": {
   "bytes": 608403,
@@ -383,6 +447,14 @@
   "originalStatic": [],
   "sha256": "21150abe86d2109ab2fc62f56e811a3ee72344de8001afdb8ebfcad66931a8a3"
  },
+ "avalugg-hisui": {
+  "bytes": 1243495,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/avalugg-hisui.dat",
+  "originalStatic": [],
+  "sha256": "89ae4178cabb39983e454f28de0e2598fe389943359ae9c156d1cf4a3969fc70"
+ },
  "axew": {
   "bytes": 476978,
   "distinctShiny": true,
@@ -431,6 +503,14 @@
   "originalStatic": [],
   "sha256": "1d5429d04788ef7a6e393638ba7c4a74394101492f18c735af7aa0f57c73f45f"
  },
+ "banette": {
+  "bytes": 1072106,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/banette.dat",
+  "originalStatic": [],
+  "sha256": "dbdd66a830ce4ec9c27e92433e41f97e10a47d01e6cf71ca60c2cb48ba37c1ad"
+ },
  "barbaracle": {
   "bytes": 920440,
   "distinctShiny": true,
@@ -455,6 +535,14 @@
   "originalStatic": [],
   "sha256": "86b7889fb7a030800aff5852d5294945f0334ea70267a1f5647df9df2ffdc3c0"
  },
+ "basculegion": {
+  "bytes": 1215954,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/basculegion.dat",
+  "originalStatic": [],
+  "sha256": "3b91e8d01c509247720213a21f6f376f83659938ab54ea5b20313346521442d5"
+ },
  "basculin": {
   "bytes": 433836,
   "distinctShiny": true,
@@ -471,6 +559,14 @@
   "originalStatic": [],
   "sha256": "080196a864562abeef2bc8a852bf2a26237514054b3fb0849ae765b46c4f7cfc"
  },
+ "bastiodon": {
+  "bytes": 785590,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/bastiodon.dat",
+  "originalStatic": [],
+  "sha256": "f002525d4395c4cb94c52d79debeb92af6dddcbad245f2406becce2ff958795b"
+ },
  "baxcalibur": {
   "bytes": 1562859,
   "distinctShiny": true,
@@ -478,6 +574,14 @@
   "file": "pokemon/baxcalibur.dat",
   "originalStatic": [],
   "sha256": "5a00a8236c88f438561d299349833a4fbefc58fcec8e4911c3e6ab3cfb7b0eb1"
+ },
+ "bayleef": {
+  "bytes": 1102676,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/bayleef.dat",
+  "originalStatic": [],
+  "sha256": "5a37232dc9a457ac3096a98417e74b8ef5c19f73444757820c3c3393fb595aaa"
  },
  "beartic": {
   "bytes": 694708,
@@ -518,6 +622,14 @@
   "file": "pokemon/bellossom.dat",
   "originalStatic": [],
   "sha256": "6218c4fbd4898571e2a6cf052a39f87632376e378fae6e77ea807a342d44e095"
+ },
+ "bellsprout": {
+  "bytes": 905479,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/bellsprout.dat",
+  "originalStatic": [],
+  "sha256": "020dd241058d6837ea2ed838ae85c1cec71529f261b83ffdfc4be458ffb2df2f"
  },
  "bergmite": {
   "bytes": 495470,
@@ -607,6 +719,14 @@
   "originalStatic": [],
   "sha256": "9c460cf053f4b727ba910024725765e8b8a8eedab7c4cb3a9cafe292efccd203"
  },
+ "blitzle": {
+  "bytes": 909908,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/blitzle.dat",
+  "originalStatic": [],
+  "sha256": "222748a8a85cdc7f92431406c8a4a63d69ca118d154dd08baa58628f421ae0ce"
+ },
  "boldore": {
   "bytes": 500956,
   "distinctShiny": true,
@@ -655,6 +775,14 @@
   "originalStatic": [],
   "sha256": "260460097a6a50061d095f627c7435a5f61bab6b522d1011cd20dea7217f44c1"
  },
+ "braixen": {
+  "bytes": 1585578,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/braixen.dat",
+  "originalStatic": [],
+  "sha256": "b062d913fa2267dd8211d9a000a6f677e5c2a8b7a605fe5377bd20a5f0ff8762"
+ },
  "brambleghast": {
   "bytes": 1229082,
   "distinctShiny": true,
@@ -678,6 +806,22 @@
   "file": "pokemon/braviary.dat",
   "originalStatic": [],
   "sha256": "dc7fa24a4ec8cd1d3bfb4708e4547c7b20956035498e956f115f8ca4efefe11c"
+ },
+ "braviary-hisui": {
+  "bytes": 1036662,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/braviary-hisui.dat",
+  "originalStatic": [],
+  "sha256": "fc687f40d92bbaac3033af5338761fd3b2d3685169e416368f0a6406ab7a3847"
+ },
+ "breloom": {
+  "bytes": 1006047,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/breloom.dat",
+  "originalStatic": [],
+  "sha256": "b1fbdf195280676250f903841f2ad7b14a90609a29f00ea74214c1324c9cc7d7"
  },
  "brionne": {
   "bytes": 767787,
@@ -711,6 +855,14 @@
   "originalStatic": [],
   "sha256": "10e028470598e596679c0b56e1d4649ecb05b6d2dc0e9d572cd9a84f693d6669"
  },
+ "bruxish": {
+  "bytes": 886199,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/bruxish.dat",
+  "originalStatic": [],
+  "sha256": "800d43d70b9604f4db8f0ad61dd22fb303d99254238ca91c1a212732726c06d2"
+ },
  "budew": {
   "bytes": 441301,
   "distinctShiny": true,
@@ -718,6 +870,14 @@
   "file": "pokemon/budew.dat",
   "originalStatic": [],
   "sha256": "cf3088feb8168105801addb3b252d1e3896cfc5fcae5b25c70f8ee3bd785b9bc"
+ },
+ "buizel": {
+  "bytes": 1167428,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/buizel.dat",
+  "originalStatic": [],
+  "sha256": "f3d09659ff418021337f3c5932863bb2201344edb53a8a1a52507f2ea0f7e4f4"
  },
  "bulbasaur": {
   "bytes": 488807,
@@ -775,6 +935,22 @@
   "originalStatic": [],
   "sha256": "187942d2c6d885c54dba73eefd47d5b9b02685df083cab5310d05d815be71720"
  },
+ "cacnea": {
+  "bytes": 790868,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/cacnea.dat",
+  "originalStatic": [],
+  "sha256": "067d9880968ecc4d533e302240f31748aa08c4d15fb16b46603a60bdefbb6915"
+ },
+ "cacturne": {
+  "bytes": 858732,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/cacturne.dat",
+  "originalStatic": [],
+  "sha256": "6adb99e3ed7f51970fd937bfa39a622561762467afc548fd649cf260cc6d25b0"
+ },
  "calyrex": {
   "bytes": 754591,
   "distinctShiny": true,
@@ -798,6 +974,14 @@
   "file": "pokemon/calyrex-shadow.dat",
   "originalStatic": [],
   "sha256": "35f5043e5ff1a3ab2d78df5cf4ae60108c01c166c764681a2d472dbe1002372c"
+ },
+ "camerupt": {
+  "bytes": 1060099,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/camerupt.dat",
+  "originalStatic": [],
+  "sha256": "d61ec6552386261b79bd6303ab4b3f6637c6f4e1c8cc64705eb5d15d15cea7ee"
  },
  "capsakid": {
   "bytes": 814617,
@@ -991,6 +1175,22 @@
   "originalStatic": [],
   "sha256": "ae80bf9a26219de701f18ae41944ca89edf69289b05294b91e62e7a6e7efa026"
  },
+ "chesnaught": {
+  "bytes": 1272230,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/chesnaught.dat",
+  "originalStatic": [],
+  "sha256": "2d8883ed02a7b2116b532798a1e229ed4e1982bf433c9416ecbaa47aeb81f671"
+ },
+ "chespin": {
+  "bytes": 721793,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/chespin.dat",
+  "originalStatic": [],
+  "sha256": "662da6d37a151ebff2d3871b6a5e5addde91d5610a89c1d89a6fa52cbb23c4a3"
+ },
  "chewtle": {
   "bytes": 372949,
   "distinctShiny": true,
@@ -1007,6 +1207,30 @@
   "originalStatic": [],
   "sha256": "10b009e2ac7854bc13a18879d1de8fe39c6167ec8732a6ac5d70db36038df1ee"
  },
+ "chikorita": {
+  "bytes": 731269,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/chikorita.dat",
+  "originalStatic": [],
+  "sha256": "22b61adf3ff200c5fd03029c85400d1a36fb885e28d62fb75a05ac96781e2d5e"
+ },
+ "chimchar": {
+  "bytes": 1016160,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/chimchar.dat",
+  "originalStatic": [],
+  "sha256": "41f4cb26af2c551201ae233f9bc15bafb8feb9489ce9a773a0d4b0c39bdff956"
+ },
+ "chimecho": {
+  "bytes": 567778,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/chimecho.dat",
+  "originalStatic": [],
+  "sha256": "85e01733cd503f42ceba34270357163123bb46190025b943a433c883c85499ec"
+ },
  "chinchou": {
   "bytes": 572589,
   "distinctShiny": true,
@@ -1014,6 +1238,14 @@
   "file": "pokemon/chinchou.dat",
   "originalStatic": [],
   "sha256": "f1d66a38f1e614ee8d5e031de973f7bebcfa385dbdfc2733b795281295c0ecb5"
+ },
+ "chingling": {
+  "bytes": 579911,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/chingling.dat",
+  "originalStatic": [],
+  "sha256": "086d11f8f5a0f1b7864d67dd7a424e24a1c590297d059f4dcae74a6b833035dc"
  },
  "chiyu": {
   "bytes": 1947021,
@@ -1287,6 +1519,22 @@
   "originalStatic": [],
   "sha256": "eba9aee76941f7ea7e048d4cabef7e8aa04ac8d767ef1b763415062ba0128634"
  },
+ "crabominable": {
+  "bytes": 1331260,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/crabominable.dat",
+  "originalStatic": [],
+  "sha256": "43e353777e4e549ff61538153e2386ca3d650a087a200f8a944fe722ca05575f"
+ },
+ "crabrawler": {
+  "bytes": 929505,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/crabrawler.dat",
+  "originalStatic": [],
+  "sha256": "8512306c0a1428db704a614533bf06627cec0895bd3fef23babb6dfa7febbe74"
+ },
  "cradily": {
   "bytes": 1029686,
   "distinctShiny": true,
@@ -1318,6 +1566,14 @@
   "file": "pokemon/cramorant-gulping.dat",
   "originalStatic": [],
   "sha256": "3bd154cc973370cdcd6f37faa67b29f6324472a7aeb4271b39c9545aac519f62"
+ },
+ "cranidos": {
+  "bytes": 854388,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/cranidos.dat",
+  "originalStatic": [],
+  "sha256": "55b1d579c17c8668871e1b2fc0b95f779c3b06d6b4036fbeea9e8ca786867c8d"
  },
  "crawdaunt": {
   "bytes": 523096,
@@ -1366,6 +1622,14 @@
   "file": "pokemon/crocalor.dat",
   "originalStatic": [],
   "sha256": "64dcafaa45929cbcb6bf64224d2355b8272193d8afa48a16b77ba855106eb389"
+ },
+ "croconaw": {
+  "bytes": 720243,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/croconaw.dat",
+  "originalStatic": [],
+  "sha256": "f3026839be3fbfbb2a1b91f713f653e43d4d8709733197ebd19d1a5758ee8434"
  },
  "crustle": {
   "bytes": 696449,
@@ -1431,6 +1695,14 @@
   "originalStatic": [],
   "sha256": "906f06136ca6cdc04e6f74a12052ebdf8de4ac1c4bc22d08b029f7bac9e7f97a"
  },
+ "cyndaquil": {
+  "bytes": 804556,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/cyndaquil.dat",
+  "originalStatic": [],
+  "sha256": "d44b52b3ad5288556323de8387ac04e478d3ce211a156931033ad0b5b89e6792"
+ },
  "dachsbun": {
   "bytes": 1467108,
   "distinctShiny": true,
@@ -1438,6 +1710,14 @@
   "file": "pokemon/dachsbun.dat",
   "originalStatic": [],
   "sha256": "dd7513dd2b81f7c2333a28a5a7cdde5024abf2c54f8f142a12011e77a5385219"
+ },
+ "darkrai": {
+  "bytes": 1423732,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/darkrai.dat",
+  "originalStatic": [],
+  "sha256": "284caa13bee8343394a10346c8addf3f6df260faf1af1fa9ce67d0734870c169"
  },
  "darmanitan": {
   "bytes": 565936,
@@ -1507,6 +1787,14 @@
   "originalStatic": [],
   "sha256": "30a2cd97ae4e45a377cd0f682f26c4304dd0da60eb3e2b2213e23a7b0692699c"
  },
+ "decidueye-hisui": {
+  "bytes": 1359147,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/decidueye-hisui.dat",
+  "originalStatic": [],
+  "sha256": "53a5476ee600e51c27a52b856919d7777deeb30a88ee5913f1d16276132b5693"
+ },
  "dedenne": {
   "bytes": 639248,
   "distinctShiny": true,
@@ -1514,6 +1802,14 @@
   "file": "pokemon/dedenne.dat",
   "originalStatic": [],
   "sha256": "e740f9ad9fff095dbbdb41073b69b9171bfd9643adbeed9b3ba5229a4dfa1f16"
+ },
+ "deerling": {
+  "bytes": 815841,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/deerling.dat",
+  "originalStatic": [],
+  "sha256": "8ac42ceb11924adc33677c6d6feeaa7a4be7af64826ed440c2250793a8b1c424"
  },
  "deino": {
   "bytes": 517851,
@@ -1530,6 +1826,38 @@
   "file": "pokemon/delibird.dat",
   "originalStatic": [],
   "sha256": "19b8621d9a30037a6fca61c0f6fefc7d31420556d3a79647db87738645404ba9"
+ },
+ "delphox": {
+  "bytes": 2077183,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/delphox.dat",
+  "originalStatic": [],
+  "sha256": "559b359725bee14f069a74ed29135e296a0ea6ea1e17ab3d62e86f495bae73a4"
+ },
+ "deoxys": {
+  "bytes": 1095357,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/deoxys.dat",
+  "originalStatic": [],
+  "sha256": "fa2aae8ba8675c29e702869063afb099a646674fa5767b5af35172baaf656713"
+ },
+ "dewgong": {
+  "bytes": 771064,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/dewgong.dat",
+  "originalStatic": [],
+  "sha256": "9b3760c79358e54f29410631fdddba4d17587dfe772f743a8cd23a994b033131"
+ },
+ "dewott": {
+  "bytes": 1165974,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/dewott.dat",
+  "originalStatic": [],
+  "sha256": "371b22495d7ae9eec966963f07544be7796fa18195129fa54e14aba66b87c4e1"
  },
  "dewpider": {
   "bytes": 467425,
@@ -1554,6 +1882,14 @@
   "file": "pokemon/dialga.dat",
   "originalStatic": [],
   "sha256": "058af0611924d17b742bdf701074be356bdedcf49dac5481b89dfdc0b6785dfe"
+ },
+ "dialga-origin": {
+  "bytes": 1151416,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/dialga-origin.dat",
+  "originalStatic": [],
+  "sha256": "15016da3137567b38b2fbe2c324f0066f2becf7642874832bb3d8698bc781454"
  },
  "diancie": {
   "bytes": 502559,
@@ -1603,6 +1939,22 @@
   "originalStatic": [],
   "sha256": "574d047aaf3a1c4d56bba2d310e68e4f2534a599e007d81bb1f9cf1e9150c43a"
  },
+ "dodrio": {
+  "bytes": 1178325,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/dodrio.dat",
+  "originalStatic": [],
+  "sha256": "aab03dd05a2484c3a19d52816192007e61483188a02f334bb1c231f4666fdf4d"
+ },
+ "doduo": {
+  "bytes": 907568,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/doduo.dat",
+  "originalStatic": [],
+  "sha256": "d85a1d13d356b797f884b4c905dff88b675bb01723f1cda571dfdb7b71ebdbf2"
+ },
  "dolliv": {
   "bytes": 1569218,
   "distinctShiny": true,
@@ -1618,6 +1970,14 @@
   "file": "pokemon/dondozo.dat",
   "originalStatic": [],
   "sha256": "2b5edca4a343882efb4cb4ef37df5d320dcc3045c05e4743f43caf5454279f00"
+ },
+ "donphan": {
+  "bytes": 971359,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/donphan.dat",
+  "originalStatic": [],
+  "sha256": "e515589157ae76fc18ebb6afdc9c2888f8b1956a70114cab393f899b3a14355a"
  },
  "dottler": {
   "bytes": 614801,
@@ -1771,6 +2131,14 @@
   "originalStatic": [],
   "sha256": "eda7714347eebf29ec38befc703fdb67b35d7110075c5f77101cb9ece3ddb472"
  },
+ "drowzee": {
+  "bytes": 903748,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/drowzee.dat",
+  "originalStatic": [],
+  "sha256": "4797ed4b7200afd69bfa06f77b9c7bc045bb60c100d79549a1bdd356779e6a8c"
+ },
  "druddigon": {
   "bytes": 614344,
   "distinctShiny": true,
@@ -1786,6 +2154,14 @@
   "file": "pokemon/dubwool.dat",
   "originalStatic": [],
   "sha256": "0f7c268123ed849eabd9cbaf32008611909dcef80a3db9cd8d0a00bd2834e4fa"
+ },
+ "ducklett": {
+  "bytes": 791655,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/ducklett.dat",
+  "originalStatic": [],
+  "sha256": "5d4f45f25a3368cae06249523f3b761b8d2bf32b52c0ca9b168c589fc157f038"
  },
  "dudunsparce": {
   "bytes": 824851,
@@ -1883,6 +2259,22 @@
   "originalStatic": [],
   "sha256": "e6296e476da427037faa1b57bf52406ea43876838e8275008b227f314275e511"
  },
+ "eelektrik": {
+  "bytes": 606540,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/eelektrik.dat",
+  "originalStatic": [],
+  "sha256": "368cb69a95ec8e82d393a073b9fc230023f8831b57715bf8c3fc94d14698862b"
+ },
+ "eelektross": {
+  "bytes": 1176298,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/eelektross.dat",
+  "originalStatic": [],
+  "sha256": "1c22ba67c01e65d6f4042115d435aecdc2ce405ebf04dfb15ec71bd76273adb7"
+ },
  "eevee": {
   "bytes": 653446,
   "distinctShiny": true,
@@ -1923,6 +2315,14 @@
   "originalStatic": [],
   "sha256": "97d97daedbaeae709e62b1f6c85d72ed886b0b2ee367f12170e4c1ea108ca630"
  },
+ "ekans": {
+  "bytes": 722679,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/ekans.dat",
+  "originalStatic": [],
+  "sha256": "9fff3c120a03dfdc08f590cd61cf9185060ac38f755e33bca49cdb49eda3dd73"
+ },
  "eldegoss": {
   "bytes": 840645,
   "distinctShiny": true,
@@ -1955,6 +2355,22 @@
   "originalStatic": [],
   "sha256": "d4fe8213be81852303e3d2f3dd98d45e9e0680fe1d5e23af1876620e58e962dd"
  },
+ "electrode": {
+  "bytes": 285383,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/electrode.dat",
+  "originalStatic": [],
+  "sha256": "d7067527c126f32b451120b36c20aa93f6f5d999fac2cf00f439ea370411a7dc"
+ },
+ "electrode-hisui": {
+  "bytes": 305260,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/electrode-hisui.dat",
+  "originalStatic": [],
+  "sha256": "e884b2e5eb43e0c934cd657fe432540d6b212797496393cffa162ef463b89e88"
+ },
  "elekid": {
   "bytes": 490962,
   "distinctShiny": true,
@@ -1971,6 +2387,14 @@
   "originalStatic": [],
   "sha256": "4b8653379b145885dcb7acf31a1274ac51ccf5484827ce3f0fbe9f0bc9035756"
  },
+ "emboar": {
+  "bytes": 1106103,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/emboar.dat",
+  "originalStatic": [],
+  "sha256": "870c439b7735fad2f5eafad55988f496eee9097307da45fe7c40892d6c6b6dbe"
+ },
  "emolga": {
   "bytes": 806908,
   "distinctShiny": true,
@@ -1978,6 +2402,22 @@
   "file": "pokemon/emolga.dat",
   "originalStatic": [],
   "sha256": "1975517e9d7b4d12e231f77a49e2f54f8dc2b8c69a62953583f2c936c4ce3bd3"
+ },
+ "empoleon": {
+  "bytes": 875467,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/empoleon.dat",
+  "originalStatic": [],
+  "sha256": "ec4e6a6d4e0b8c828d63f6f41eb87a559ffe269b2f0e616a739a695be89ad22a"
+ },
+ "enamorus": {
+  "bytes": 1385995,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/enamorus.dat",
+  "originalStatic": [],
+  "sha256": "ff9dfb7f44d86d8335def94df946b768f19abee32f5fe88d57d76c2d9a9dfb73"
  },
  "entei": {
   "bytes": 634411,
@@ -2117,6 +2557,22 @@
   "originalStatic": [],
   "sha256": "fec6204aeab2ae806cd8979bbd70f8b163303118801ccc1af3fb20b1404e0d10"
  },
+ "fennekin": {
+  "bytes": 1292705,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/fennekin.dat",
+  "originalStatic": [],
+  "sha256": "0dea59939137d5ceda90a498c181261312f3428dab5fff2afd914d81d04fab2d"
+ },
+ "feraligatr": {
+  "bytes": 1040905,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/feraligatr.dat",
+  "originalStatic": [],
+  "sha256": "b37c281df52ba0fe304a8a2e2a3ba7994bb16eedf2ca8c6f7fbc9c53cc9219ee"
+ },
  "ferroseed": {
   "bytes": 333597,
   "distinctShiny": true,
@@ -2160,6 +2616,30 @@
   "file": "pokemon/finizen.dat",
   "originalStatic": [],
   "sha256": "1a39039d98a2251693f314533d2d59479a655027179c3606cc97c947e5f9785f"
+ },
+ "finneon": {
+  "bytes": 660382,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/finneon.dat",
+  "originalStatic": [],
+  "sha256": "5042efa101c6a73207be0215e3dd468498e886688a37fae8bf178d5ebad6573b"
+ },
+ "flaaffy": {
+  "bytes": 1151515,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/flaaffy.dat",
+  "originalStatic": [],
+  "sha256": "9d74246d02159914ad3ef522e14e5fa741577ff7002b322912d5ac5c7ccc89c7"
+ },
+ "flabebe": {
+  "bytes": 1197259,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/flabebe.dat",
+  "originalStatic": [],
+  "sha256": "14e7fdc3eace031485b049bf95dc73b19cca852e377eff6b3e85d12690f7956f"
  },
  "flamigo": {
   "bytes": 1276520,
@@ -2217,6 +2697,22 @@
   "originalStatic": [],
   "sha256": "948343d31ab7ed5c9bda889aecc14bc3673357087966f6d1765c024ec4330775"
  },
+ "floatzel": {
+  "bytes": 1376642,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/floatzel.dat",
+  "originalStatic": [],
+  "sha256": "e721851d186bb150e8e0e5b25b1721998e188afd503fe33bbbced7bf5ccab098"
+ },
+ "floette": {
+  "bytes": 1311439,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/floette.dat",
+  "originalStatic": [],
+  "sha256": "1a14caf4ce9bfbe4cefefd4d4f98b31b576d42cf669caed59c2028e00e5c8652"
+ },
  "floragato": {
   "bytes": 1750298,
   "distinctShiny": true,
@@ -2224,6 +2720,14 @@
   "file": "pokemon/floragato.dat",
   "originalStatic": [],
   "sha256": "e9d52e264f0af52ef27714c9ca457db72e86d3c7242357203e81369faef4e076"
+ },
+ "florges": {
+  "bytes": 1667622,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/florges.dat",
+  "originalStatic": [],
+  "sha256": "2c0134f29f76aa05cfbee6f8dc4700e46fe5aa8e1f2a5b2284608967ed500a1a"
  },
  "fluttermane": {
   "bytes": 2129255,
@@ -2257,6 +2761,14 @@
   "originalStatic": [],
   "sha256": "22dc20c7e8189aab208f2e0f484f6e889c446665e51ad0b060fb17f5979ecc72"
  },
+ "forretress": {
+  "bytes": 562989,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/forretress.dat",
+  "originalStatic": [],
+  "sha256": "8fc6f236ec0959a55cb275ffb243ffda8c5364a96e08be0d97ba28be4bbbd742"
+ },
  "fraxure": {
   "bytes": 634598,
   "distinctShiny": true,
@@ -2289,6 +2801,22 @@
   "originalStatic": [],
   "sha256": "93dd649c92502d40ac746b31d0d062b57d9ec4617a5566ff5e8d06499d2dddf3"
  },
+ "froakie": {
+  "bytes": 778618,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/froakie.dat",
+  "originalStatic": [],
+  "sha256": "082a410d8e00a2e3421946a375406a72e7f30f0083305947912afb8ca36019bd"
+ },
+ "frogadier": {
+  "bytes": 897147,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/frogadier.dat",
+  "originalStatic": [],
+  "sha256": "89c392d2d984c6d7cb361f2bf5e2b6e663f565464912c49a9a4622f8ef565560"
+ },
  "froslass": {
   "bytes": 545705,
   "distinctShiny": true,
@@ -2312,6 +2840,14 @@
   "file": "pokemon/fuecoco.dat",
   "originalStatic": [],
   "sha256": "8866cf5141553c972231dbd991ad75304d0da9018a3f1be082aa33c8654818f6"
+ },
+ "furret": {
+  "bytes": 721082,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/furret.dat",
+  "originalStatic": [],
+  "sha256": "264c276fe9bc18bc8aa7aa984b7d0aff886d377460903e983d5091c1caae13d3"
  },
  "gabite": {
   "bytes": 433858,
@@ -2473,6 +3009,22 @@
   "originalStatic": [],
   "sha256": "5a21120cae657189f17cffb447508a79ab224a202b25b7b5da472c534d82d2f2"
  },
+ "geodude": {
+  "bytes": 737814,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/geodude.dat",
+  "originalStatic": [],
+  "sha256": "86f1c58fd6002475615ec7580641ba8ec0c63925fcc3069a2e1270d3ef9edf05"
+ },
+ "geodude-alola": {
+  "bytes": 798562,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/geodude-alola.dat",
+  "originalStatic": [],
+  "sha256": "3afc14ab888333fe6986cc3d0d47c2483e3da25108fc75f12a58d7750092623f"
+ },
  "gholdengo": {
   "bytes": 1589787,
   "distinctShiny": true,
@@ -2512,6 +3064,22 @@
   "file": "pokemon/gimmighoul.dat",
   "originalStatic": [],
   "sha256": "b4c0d07c40262c67ed3737b63c69b551322f79dc5e082cf5d5fda1ed488ea8c5"
+ },
+ "gimmighoul-roaming": {
+  "bytes": 663069,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/gimmighoul-roaming.dat",
+  "originalStatic": [],
+  "sha256": "858626c7b613cd8ea675334f3edf306f33ae1a66f553416d5060b1fd71aed57f"
+ },
+ "girafarig": {
+  "bytes": 747768,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/girafarig.dat",
+  "originalStatic": [],
+  "sha256": "624886baacbff1381a37bd3d78b596bb6f7d71262a0c94900941857c45c03867"
  },
  "giratina": {
   "bytes": 994126,
@@ -2553,6 +3121,14 @@
   "originalStatic": [],
   "sha256": "b7f4482eb5e4fc0ff7d8d64c0708eae3a50150d16987b8e87f7f7c4049b7b1d7"
  },
+ "gligar": {
+  "bytes": 697552,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/gligar.dat",
+  "originalStatic": [],
+  "sha256": "1cb8388d3405ef15de1d53d352ca8d1f017e2bd163aa7ca3373c44b5f1aa5ccc"
+ },
  "glimmet": {
   "bytes": 456708,
   "distinctShiny": true,
@@ -2569,6 +3145,14 @@
   "originalStatic": [],
   "sha256": "1b50ba2c48751e88ff042dbbc205a5b0103c13fcd35277583c399fe0277db6c3"
  },
+ "gliscor": {
+  "bytes": 659588,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/gliscor.dat",
+  "originalStatic": [],
+  "sha256": "8b88076d38a3c4411514e2a491c5c733da457a73f71b1c716b065ea42cd093cc"
+ },
  "gloom": {
   "bytes": 590122,
   "distinctShiny": true,
@@ -2584,6 +3168,14 @@
   "file": "pokemon/gloom-f.dat",
   "originalStatic": [],
   "sha256": "6ab91a82c20bb8f6cf0a8ff35a0a0e371f3c0e74609f23ea9082ee556e821c27"
+ },
+ "gogoat": {
+  "bytes": 1265983,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/gogoat.dat",
+  "originalStatic": [],
+  "sha256": "b5f094aa8abd18fb7fa1c86ca5f73fb93f3ab6b43ed7b50271fe4e077d73123e"
  },
  "golbat": {
   "bytes": 498594,
@@ -2625,6 +3217,22 @@
   "originalStatic": [],
   "sha256": "9b29f4fdb438ff7f9203234d8df04b96c16eb7d7a69133a7efbe96958fd4c01b"
  },
+ "golem": {
+  "bytes": 823878,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/golem.dat",
+  "originalStatic": [],
+  "sha256": "9bfc0dc20c314aed582efcb6017c34fcb3854260e2aa9f4043ff8857cd16ccb9"
+ },
+ "golem-alola": {
+  "bytes": 888074,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/golem-alola.dat",
+  "originalStatic": [],
+  "sha256": "3419b1e6455fde39c868d138c3a2b3e7cf5fa05d8e5c7a903cc6588453487371"
+ },
  "golett": {
   "bytes": 428611,
   "distinctShiny": true,
@@ -2656,6 +3264,14 @@
   "file": "pokemon/goodra.dat",
   "originalStatic": [],
   "sha256": "642f4b52dfc1dab67f6a57231f6339b928d9bf911b3cef198f3add442cb32d8b"
+ },
+ "goodra-hisui": {
+  "bytes": 1328834,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/goodra-hisui.dat",
+  "originalStatic": [],
+  "sha256": "dc2a6c99e9d29fa8cf774ce883c6476c6bd0b885d3bf3d5977ee82fe7e3da9d7"
  },
  "goomy": {
   "bytes": 371090,
@@ -2745,6 +3361,14 @@
   "originalStatic": [],
   "sha256": "4aa2f02e77be89e924ad54d63a8f86245e347fe15f5556643b9d60de7cc6c9fd"
  },
+ "granbull": {
+  "bytes": 938358,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/granbull.dat",
+  "originalStatic": [],
+  "sha256": "45c3bfd212b3b99e9f3e4419a756d7d7e031cf46ab66467e6c1290bce41a6d26"
+ },
  "grapploct": {
   "bytes": 963380,
   "distinctShiny": true,
@@ -2752,6 +3376,22 @@
   "file": "pokemon/grapploct.dat",
   "originalStatic": [],
   "sha256": "c3c7e3931db495db0fc2b0dd85b6b7aed90e8926697ba2f8fc85d780c6718d69"
+ },
+ "graveler": {
+  "bytes": 795354,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/graveler.dat",
+  "originalStatic": [],
+  "sha256": "72704a8097a1b5696578233bed3c4800e222a7d42906b473b69c7d58a0d06ff8"
+ },
+ "graveler-alola": {
+  "bytes": 851958,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/graveler-alola.dat",
+  "originalStatic": [],
+  "sha256": "6da33c204d360d322d41ffe66730c723baa50a8ca73fcbeed77baa7c4245daf3"
  },
  "greattusk": {
   "bytes": 2599682,
@@ -2777,6 +3417,30 @@
   "originalStatic": [],
   "sha256": "ee5ed8b5876fe21b4f6ff2978a0712473147fed3fb484e04f67b17cd24f8e6a1"
  },
+ "greninja": {
+  "bytes": 1091544,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/greninja.dat",
+  "originalStatic": [],
+  "sha256": "4b930ec05ef13835497f605b941c2e21109ac5af2bda680678ee070682f40e6b"
+ },
+ "grimer": {
+  "bytes": 1005461,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/grimer.dat",
+  "originalStatic": [],
+  "sha256": "858c3504410330000bed3267e3a955be37c33a7174ade23fad18f056467c60ec"
+ },
+ "grimer-alola": {
+  "bytes": 1213899,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/grimer-alola.dat",
+  "originalStatic": [],
+  "sha256": "442d9eb0def5a2df6b478494a8e3e1e00c0ce36ee413d0887591e5b35e48358e"
+ },
  "grimmsnarl": {
   "bytes": 1288281,
   "distinctShiny": true,
@@ -2800,6 +3464,14 @@
   "file": "pokemon/grookey.dat",
   "originalStatic": [],
   "sha256": "1e38df77d9ac5a13c0b3685b8fb9edb90edf1c952b3440281ff4abe9699e0c4d"
+ },
+ "grotle": {
+  "bytes": 1087245,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/grotle.dat",
+  "originalStatic": [],
+  "sha256": "ca9ddbdbb2ac81b7c032968e460441c91219f2e437c65d4a52d3b5f9ac006c32"
  },
  "groudon": {
   "bytes": 705355,
@@ -2825,6 +3497,14 @@
   "originalStatic": [],
   "sha256": "21f510e88e7d1ce93a673f1b362bc6a6c6f0548a0756a779779710481b787ae9"
  },
+ "growlithe-hisui": {
+  "bytes": 1152725,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/growlithe-hisui.dat",
+  "originalStatic": [],
+  "sha256": "5fa91b321981a2d67e85ccc136d5fa73f7b5afc3097dc11187b65fca05903287"
+ },
  "grubbin": {
   "bytes": 406551,
   "distinctShiny": true,
@@ -2832,6 +3512,30 @@
   "file": "pokemon/grubbin.dat",
   "originalStatic": [],
   "sha256": "d66aaf4b653f868fccdab6ea1052ecccad5a87a7ab9852927ad03207648751ee"
+ },
+ "grumpig": {
+  "bytes": 899618,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/grumpig.dat",
+  "originalStatic": [],
+  "sha256": "0fc64f8b52236542d59a625c8e1f29c109ecd17e2cedc2d67cf1e015d4648825"
+ },
+ "gulpin": {
+  "bytes": 723237,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/gulpin.dat",
+  "originalStatic": [],
+  "sha256": "f7e4fd5cebf004f68c2dca2aa66077e82ec6aa6a7834ba2c54b1f0947eed342c"
+ },
+ "gumshoos": {
+  "bytes": 1034727,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/gumshoos.dat",
+  "originalStatic": [],
+  "sha256": "132355effb8cf966ae8e234b383e7c4fe567518578f667b8ca128675edc60a4a"
  },
  "gurdurr": {
   "bytes": 423094,
@@ -2880,6 +3584,14 @@
   "file": "pokemon/happiny.dat",
   "originalStatic": [],
   "sha256": "af56efabb5930a346100e5742ef1bdf504e33ff8145b7d90c4262b09a33cc825"
+ },
+ "hariyama": {
+  "bytes": 1086755,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/hariyama.dat",
+  "originalStatic": [],
+  "sha256": "857f8047043ec2e58f742048c3b49c09cb1f2b3b7c5f4753bd94331652e82a09"
  },
  "hatenna": {
   "bytes": 453631,
@@ -3057,6 +3769,14 @@
   "originalStatic": [],
   "sha256": "7eb20d6ecf6f7bb84c2da17f46eaf57173e6d8afed061bd33852f32383a3c37e"
  },
+ "honchkrow": {
+  "bytes": 1141570,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/honchkrow.dat",
+  "originalStatic": [],
+  "sha256": "eb6fbd88d0b52c54a33fe640a0d86c194139b53cbc018934e48eb25b088470bc"
+ },
  "honedge": {
   "bytes": 530874,
   "distinctShiny": true,
@@ -3064,6 +3784,14 @@
   "file": "pokemon/honedge.dat",
   "originalStatic": [],
   "sha256": "14be5e8d99981932b1cf36770d5bad8d29f98ddd01571f8f36a229d376736352"
+ },
+ "hoopa": {
+  "bytes": 779882,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/hoopa.dat",
+  "originalStatic": [],
+  "sha256": "a499e2d8ed95e69fc3067122904c4612fa2dfe0d275489a505c590e5e4ba25e2"
  },
  "hoothoot": {
   "bytes": 667800,
@@ -3073,6 +3801,14 @@
   "originalStatic": [],
   "sha256": "67d1e7959bdf126698c4f85c2ab7b722fe61f09f56fd27b2068c5615f96998e6"
  },
+ "hoppip": {
+  "bytes": 666928,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/hoppip.dat",
+  "originalStatic": [],
+  "sha256": "315a1bc24728774eaff53acd83f2757782d88df9c45ad22e7148d3174432dcb3"
+ },
  "horsea": {
   "bytes": 426435,
   "distinctShiny": true,
@@ -3080,6 +3816,22 @@
   "file": "pokemon/horsea.dat",
   "originalStatic": [],
   "sha256": "95e3e8d3bb1099bc5b0fe94195d610deb544dc80e514d83c715732f178ffb8f6"
+ },
+ "houndoom": {
+  "bytes": 830051,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/houndoom.dat",
+  "originalStatic": [],
+  "sha256": "f252f3f595ca947c62109dd03d127a8e1cee3ebdd52d8567353472ed596e1ee0"
+ },
+ "houndour": {
+  "bytes": 885597,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/houndour.dat",
+  "originalStatic": [],
+  "sha256": "9ea9b855ba2fd79981aa28a03f2664cd50a3a1192d386e5a8b5da849a4b0b502"
  },
  "houndstone": {
   "bytes": 2680337,
@@ -3105,6 +3857,14 @@
   "originalStatic": [],
   "sha256": "be865167a9b5a94c25f9d24157d34a0805feb227d18f07b92b46773672ad0c00"
  },
+ "hypno": {
+  "bytes": 1161779,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/hypno.dat",
+  "originalStatic": [],
+  "sha256": "0100785d58ae5a6fd235cf9a9b4c7923e5b836b9bee9d61840496f54ecff0f17"
+ },
  "igglybuff": {
   "bytes": 439377,
   "distinctShiny": true,
@@ -3112,6 +3872,14 @@
   "file": "pokemon/igglybuff.dat",
   "originalStatic": [],
   "sha256": "ce638e5455d1f8765aebb588abb8c2f92ca6b3c7bdcd79cad6a938b70f71d9d2"
+ },
+ "illumise": {
+  "bytes": 735822,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/illumise.dat",
+  "originalStatic": [],
+  "sha256": "74ea6440435911e63756eb012ccd37f31139453bc6294052f4975826311fb960"
  },
  "impidimp": {
   "bytes": 454852,
@@ -3144,6 +3912,14 @@
   "file": "pokemon/indeedee-f.dat",
   "originalStatic": [],
   "sha256": "a6a3a0f55f97fafba97ef44fd51608e14381b93aa6d7bea4f7c12af61ddaf7b4"
+ },
+ "infernape": {
+  "bytes": 1335694,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/infernape.dat",
+  "originalStatic": [],
+  "sha256": "cde7fb9a57418494e84150acdbb8f382b6342345ea0fa0481b778cc84a4c59b4"
  },
  "inkay": {
   "bytes": 383880,
@@ -3313,6 +4089,14 @@
   "originalStatic": [],
   "sha256": "9e5af3b5bd6ebb08f3fb312338c74d2686dd13f53d3f47d2aa92cd2cfc2410f0"
  },
+ "jumpluff": {
+  "bytes": 631410,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/jumpluff.dat",
+  "originalStatic": [],
+  "sha256": "0969c06c253819a134978ea4c469155a9ad4decc4f94cc596b1024fc5d9325e6"
+ },
  "jynx": {
   "bytes": 1065356,
   "distinctShiny": true,
@@ -3457,6 +4241,14 @@
   "originalStatic": [],
   "sha256": "a1e5141c7c312807bf0121b5066bb1876aab8ff3f855e57cfc284d0589d4b105"
  },
+ "kleavor": {
+  "bytes": 868204,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/kleavor.dat",
+  "originalStatic": [],
+  "sha256": "5650e63840164692794410b0a650f56813502b449bddec227777296891d33899"
+ },
  "klefki": {
   "bytes": 412740,
   "distinctShiny": true,
@@ -3489,6 +4281,14 @@
   "originalStatic": [],
   "sha256": "24a0c75bb9f7ad8a892f685c3cba3945e61f19c9f1c2f7d99f366f923745c655"
  },
+ "komala": {
+  "bytes": 1260230,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/komala.dat",
+  "originalStatic": [],
+  "sha256": "aed93702d9b054febd278c71dd6dc92a7888beae9afb24158caab7bdaa753adc"
+ },
  "kommo-o": {
   "bytes": 1263147,
   "distinctShiny": true,
@@ -3512,6 +4312,22 @@
   "file": "pokemon/krabby.dat",
   "originalStatic": [],
   "sha256": "a160d65475da457711286e0491673351876868dfa3fb49627d71d3e3737c2b76"
+ },
+ "kricketot": {
+  "bytes": 804546,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/kricketot.dat",
+  "originalStatic": [],
+  "sha256": "0e4ef2d1f7e7451b28e47e7465486c39cb53e27071392ea6dd75961490ab8c78"
+ },
+ "kricketune": {
+  "bytes": 791974,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/kricketune.dat",
+  "originalStatic": [],
+  "sha256": "a834070d36933cfd9caea6a090c6fdb79ece51c619fd04ed8a5ee9a708ac4034"
  },
  "krokorok": {
   "bytes": 432377,
@@ -3665,6 +4481,14 @@
   "originalStatic": [],
   "sha256": "81c16c93f74c77247ba16fc0c9ec1d4941d28b447021dfcfdbe0b9b9b94f6895"
  },
+ "leavanny": {
+  "bytes": 870429,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/leavanny.dat",
+  "originalStatic": [],
+  "sha256": "020125837f421e4f98bdd00a93096bc9ff2be6ca1bb751be42b2623d71e4f532"
+ },
  "lechonk": {
   "bytes": 735033,
   "distinctShiny": true,
@@ -3713,6 +4537,14 @@
   "originalStatic": [],
   "sha256": "c5d65a66c8fbf23229b4303eeb83f2d3d82ae97def15cbaf2d6c982ed819e771"
  },
+ "lilligant-hisui": {
+  "bytes": 1095390,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/lilligant-hisui.dat",
+  "originalStatic": [],
+  "sha256": "fb975daaf422af8e5aaee449ea26de818664dc0ebf726114e1df6834e860f615"
+ },
  "lillipup": {
   "bytes": 437124,
   "distinctShiny": true,
@@ -3736,6 +4568,14 @@
   "file": "pokemon/linoone-galar.dat",
   "originalStatic": [],
   "sha256": "b9dabf6323fb9cd373186ca06ef857fa718c9b6765b337f77ac98bd8ccbd4967"
+ },
+ "litleo": {
+  "bytes": 904264,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/litleo.dat",
+  "originalStatic": [],
+  "sha256": "a05fddea8ac62bf383ba9cf1eb714120274d722e864e93a5b76dd0b9c0258fc3"
  },
  "litten": {
   "bytes": 607673,
@@ -3825,6 +4665,14 @@
   "originalStatic": [],
   "sha256": "629e296da1501d17847a4aa92a9d72ca28469f439472b0dd3b303dd4c89f19f4"
  },
+ "lumineon": {
+  "bytes": 1000154,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/lumineon.dat",
+  "originalStatic": [],
+  "sha256": "9cf4fd21c35eb90c202305ecf19355d56c687c738217981a1e2516f5c5916392"
+ },
  "lunala": {
   "bytes": 927684,
   "distinctShiny": true,
@@ -3848,6 +4696,14 @@
   "file": "pokemon/lurantis.dat",
   "originalStatic": [],
   "sha256": "16271aab131f498761b65519aede3e3c2c28347cebd300eb33b2ce3238844249"
+ },
+ "luvdisc": {
+  "bytes": 254852,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/luvdisc.dat",
+  "originalStatic": [],
+  "sha256": "e3a717b9a225e8ce747c3eebce8f1dd8898eb9f6252e5ed3c7892b9499b4a0b5"
  },
  "luxio": {
   "bytes": 699452,
@@ -3953,6 +4809,14 @@
   "originalStatic": [],
   "sha256": "3559ddece6cf72c931f41ada7207c2b497fc84f01239e5d2ac01234ad2798101"
  },
+ "magcargo": {
+  "bytes": 774236,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/magcargo.dat",
+  "originalStatic": [],
+  "sha256": "9547445a10b7b277368aa32321b822e25611c84063286671ab2151c0f57cadb5"
+ },
  "magearna": {
   "bytes": 524631,
   "distinctShiny": true,
@@ -4025,6 +4889,14 @@
   "originalStatic": [],
   "sha256": "a7a8b458c0ac14cf3c1c9f463e172f2894630249122783a5b733d84678e7596f"
  },
+ "makuhita": {
+  "bytes": 791617,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/makuhita.dat",
+  "originalStatic": [],
+  "sha256": "ea5c3802661577d8af57199f5373a8cfc22f3e9a3f711896ac1754d74a53279e"
+ },
  "malamar": {
   "bytes": 915556,
   "distinctShiny": true,
@@ -4049,6 +4921,14 @@
   "originalStatic": [],
   "sha256": "66bf4da234f3cf1294feb52dbee49842d808d3f91de5139ce8724b190836d0fa"
  },
+ "manaphy": {
+  "bytes": 747575,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/manaphy.dat",
+  "originalStatic": [],
+  "sha256": "a0713390e70516c0b63739b3dc241439b0ab91b32d13beb2823e4dc483850d57"
+ },
  "mandibuzz": {
   "bytes": 748526,
   "distinctShiny": true,
@@ -4064,6 +4944,14 @@
   "file": "pokemon/manectric.dat",
   "originalStatic": [],
   "sha256": "1a26a3e844636fe3fbc78d8dda84d7293d7a1775f0406ef5172a753ff306b3d6"
+ },
+ "mankey": {
+  "bytes": 878102,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/mankey.dat",
+  "originalStatic": [],
+  "sha256": "cbc253ac834379a23e3a2d8bd71cc45742b2c58cac0149506606d7b6cb986886"
  },
  "mantine": {
   "bytes": 723969,
@@ -4096,6 +4984,14 @@
   "file": "pokemon/mareanie.dat",
   "originalStatic": [],
   "sha256": "7ab345ab530a0cd1483d19df1455528e7452a8a1447e8e585eb8c42ce75985f9"
+ },
+ "mareep": {
+  "bytes": 1036864,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/mareep.dat",
+  "originalStatic": [],
+  "sha256": "b59165006e0667eaf6c8c4b73fa9661c142ee0c032866ecb8ffdfb81424dbb61"
  },
  "marill": {
   "bytes": 489206,
@@ -4145,6 +5041,14 @@
   "originalStatic": [],
   "sha256": "aac023fb264cc340fa3cfcb733217ecdb30dfe10d1790019689297450de3485c"
  },
+ "masquerain": {
+  "bytes": 567226,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/masquerain.dat",
+  "originalStatic": [],
+  "sha256": "0a65d6bc269cc5c54d02ceb9656cdc8098740d444113fc4f55bc83d88d1e250c"
+ },
  "maushold": {
   "bytes": 1229456,
   "distinctShiny": true,
@@ -4153,6 +5057,14 @@
   "originalStatic": [],
   "sha256": "6d0d32e5af65e0adf0baed7866923729ee8d7d24d6597c41da7c8c3ecbe160ef"
  },
+ "maushold-four": {
+  "bytes": 1036205,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/maushold-four.dat",
+  "originalStatic": [],
+  "sha256": "8003b5fa543227da304a95aa18f9682883d55c27973b545a63b79691f009c743"
+ },
  "mawile": {
   "bytes": 701616,
   "distinctShiny": true,
@@ -4160,6 +5072,30 @@
   "file": "pokemon/mawile.dat",
   "originalStatic": [],
   "sha256": "ea5ffd5c5a6ff7042af0038bfe5b27b412ac004cbaee79c7b63dfcb66ee20a2c"
+ },
+ "medicham": {
+  "bytes": 812586,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/medicham.dat",
+  "originalStatic": [],
+  "sha256": "0440fd80ab3869a400adc3d253726fa5ac0e88097cee237eabc931bcbfb22c40"
+ },
+ "meditite": {
+  "bytes": 778801,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/meditite.dat",
+  "originalStatic": [],
+  "sha256": "026964cc2c3fd70333ecadd5db46354588552071df5359815de1ea7420aaaed9"
+ },
+ "meganium": {
+  "bytes": 1345847,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/meganium.dat",
+  "originalStatic": [],
+  "sha256": "054cb4bc9982de1f2ea981c11c90062586017211b9e72227748ce328892424cf"
  },
  "melmetal": {
   "bytes": 671958,
@@ -4176,6 +5112,14 @@
   "file": "pokemon/melmetal-gmax.dat",
   "originalStatic": [],
   "sha256": "7f010fdd3af23e155339ec33a5ad900928502bdade9658cd17b2b593e2048eb0"
+ },
+ "meloetta": {
+  "bytes": 701442,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/meloetta.dat",
+  "originalStatic": [],
+  "sha256": "1b90dd7cdead038bdd228ae4be05f709589bba8f7700f57a8349a73d9058a4eb"
  },
  "meltan": {
   "bytes": 373787,
@@ -4305,6 +5249,14 @@
   "originalStatic": [],
   "sha256": "9bdc59ba297ba8e818399ad860335634980c1f682d4e3d0d6b1405c760f938a2"
  },
+ "mightyena": {
+  "bytes": 1384775,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/mightyena.dat",
+  "originalStatic": [],
+  "sha256": "3fe64115000ccc005ded900fa80241808fcc98dc73499cf65f84018292d561dc"
+ },
  "milcery": {
   "bytes": 413576,
   "distinctShiny": true,
@@ -4369,6 +5321,22 @@
   "originalStatic": [],
   "sha256": "c4fce824a877f2df462e8c312597d9af197227c4bcb1b56a37fb6d0656748f0a"
  },
+ "minior": {
+  "bytes": 542151,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/minior.dat",
+  "originalStatic": [],
+  "sha256": "1ec4657f29eb8f5d5586f3f97dedbf4cfc41c2355f891879f7691f74b80e2de2"
+ },
+ "minun": {
+  "bytes": 884047,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/minun.dat",
+  "originalStatic": [],
+  "sha256": "eebe414a2aa42acffe4961ebb047ed63c073e628fd30b54d5453482702bf14bb"
+ },
  "miraidon": {
   "bytes": 2010876,
   "distinctShiny": true,
@@ -4376,6 +5344,22 @@
   "file": "pokemon/miraidon.dat",
   "originalStatic": [],
   "sha256": "ade5cd8dc1c97f986e139184ac5d0ba97915a3d450cd4c2917162a24e6cedc7b"
+ },
+ "misdreavus": {
+  "bytes": 1025970,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/misdreavus.dat",
+  "originalStatic": [],
+  "sha256": "ccf768bf584803f6c1c3891def2818df46741cd6782f0409ff1af73bff9f9ec1"
+ },
+ "mismagius": {
+  "bytes": 1211425,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/mismagius.dat",
+  "originalStatic": [],
+  "sha256": "d58a57e76f6bba6620d9545d7c9b0c9b583d635a8c3b7c990e565b53a2ec6531"
  },
  "moltres": {
   "bytes": 1064446,
@@ -4392,6 +5376,14 @@
   "file": "pokemon/moltres-galar.dat",
   "originalStatic": [],
   "sha256": "11ae4f44d99c620a7d52e7e63390c70c98f4d7a6d55d2cf81baccedbef76b9a2"
+ },
+ "monferno": {
+  "bytes": 1262705,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/monferno.dat",
+  "originalStatic": [],
+  "sha256": "8fbee368a6c627b05f4e78eba92f8ea04da1af0b1f228abc56c4b622215ce97e"
  },
  "morelull": {
   "bytes": 442694,
@@ -4473,6 +5465,22 @@
   "originalStatic": [],
   "sha256": "4a57b8eaff4c67d3df8246af516c585887a3b3344d3630423b5c7f5fb9106f17"
  },
+ "muk": {
+  "bytes": 1006821,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/muk.dat",
+  "originalStatic": [],
+  "sha256": "46e7d9eb8f75b9a2265e6614ca837df5b31a50d04d7acceb8ce7ca0a86c43fe6"
+ },
+ "muk-alola": {
+  "bytes": 1051720,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/muk-alola.dat",
+  "originalStatic": [],
+  "sha256": "4a136af68fe70a23d08841ba3052f26c8b93c6c1b02af60ed0006bce16a988d2"
+ },
  "munchlax": {
   "bytes": 533146,
   "distinctShiny": true,
@@ -4496,6 +5504,14 @@
   "file": "pokemon/munna.dat",
   "originalStatic": [],
   "sha256": "3ea7f3854dbea9d3b4dacc7ae471b4b356d285445bd18b7ca17d89cfef37fdb1"
+ },
+ "murkrow": {
+  "bytes": 889372,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/murkrow.dat",
+  "originalStatic": [],
+  "sha256": "8b02fefb256db58fa4f32cee4d8c6548736407a97b9184096ebf020ce3d25076"
  },
  "musharna": {
   "bytes": 748556,
@@ -4680,6 +5696,22 @@
   "file": "pokemon/noivern.dat",
   "originalStatic": [],
   "sha256": "cc2ab2165ab81cf83c9879ddbf0686e190412d17992883ecfd06207e44d4f983"
+ },
+ "nosepass": {
+  "bytes": 647179,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/nosepass.dat",
+  "originalStatic": [],
+  "sha256": "664db098deaef38cc183990b4fe4b9d4e1944dcff5cbee0f907256668268ca82"
+ },
+ "numel": {
+  "bytes": 834751,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/numel.dat",
+  "originalStatic": [],
+  "sha256": "135391887599766c9a8ebfe93511242f3a882ee8777f0541155b553e70672c96"
  },
  "nuzleaf": {
   "bytes": 612937,
@@ -4893,6 +5925,14 @@
   "originalStatic": [],
   "sha256": "24d03f0abdd5de10097d9ef2cb874ff185f840a4f2dbcbdeafbaba2b29da895e"
  },
+ "oricorio": {
+  "bytes": 1129881,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/oricorio.dat",
+  "originalStatic": [],
+  "sha256": "f00b7111c07c89954f59aa873466ea410dc9a55adc45877aaa2b7e17ade8c1da"
+ },
  "orthworm": {
   "bytes": 694753,
   "distinctShiny": true,
@@ -4900,6 +5940,30 @@
   "file": "pokemon/orthworm.dat",
   "originalStatic": [],
   "sha256": "4e764e065f4b56f723e20c6391b79e85bcc9fdb4876bf7272938e76f86146736"
+ },
+ "oshawott": {
+  "bytes": 688378,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/oshawott.dat",
+  "originalStatic": [],
+  "sha256": "41cdb5488fde05903e4f2e79f4de251375c499d2ede212cf3ebecc028d86fac7"
+ },
+ "overqwil": {
+  "bytes": 632140,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/overqwil.dat",
+  "originalStatic": [],
+  "sha256": "012b699aae4d3a0306de63a7e80b64805bd4e5edb26968aae37a977092a5ae3e"
+ },
+ "pachirisu": {
+  "bytes": 899905,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/pachirisu.dat",
+  "originalStatic": [],
+  "sha256": "5ca07f0f8177cc1bd4053638223130dd69a44073db5da44f8d4abbcb4ec3182c"
  },
  "palafin": {
   "bytes": 724962,
@@ -4916,6 +5980,14 @@
   "file": "pokemon/palkia.dat",
   "originalStatic": [],
   "sha256": "f2625e529a85ee5f7bbc8fb5e1047ddf621e10fbc1b689c3151d2c574c38c69e"
+ },
+ "palkia-origin": {
+  "bytes": 1536586,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/palkia-origin.dat",
+  "originalStatic": [],
+  "sha256": "702cc5a51213717b17442719e0a5ca4cd569d69aa389b6b55c4a96dab364377e"
  },
  "palossand": {
   "bytes": 694621,
@@ -5037,6 +6109,14 @@
   "originalStatic": [],
   "sha256": "4831761b4ea9a78ce3eef1ad3c16544a313334ba3195ba4bf15cdc13861bf716"
  },
+ "phanpy": {
+  "bytes": 822926,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/phanpy.dat",
+  "originalStatic": [],
+  "sha256": "a3d0b15ba44f496df32ab12983986e21d7f94e181700130377062c20d7f2e51b"
+ },
  "phantump": {
   "bytes": 481226,
   "distinctShiny": true,
@@ -5053,6 +6133,14 @@
   "originalStatic": [],
   "sha256": "e694a02d039c321136d5fc836fbcd9f5786bc6c701eefb388e3420cf737f8f9d"
  },
+ "phione": {
+  "bytes": 726962,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/phione.dat",
+  "originalStatic": [],
+  "sha256": "c9fcbeb9d2d8bfc848063ec79e6790f159349712f5b558a6ae687e3a68cb938c"
+ },
  "pichu": {
   "bytes": 548129,
   "distinctShiny": true,
@@ -5068,6 +6156,14 @@
   "file": "pokemon/pidove.dat",
   "originalStatic": [],
   "sha256": "ab1d470bbf732c467151e10df1d8f2d7392ce6e4ef27f95385bf05f49e2d07d9"
+ },
+ "pignite": {
+  "bytes": 765011,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/pignite.dat",
+  "originalStatic": [],
+  "sha256": "7c8d84e842b3b3cb652d4817429c8dd63ee498501cf70a41d14d3012d6e25e39"
  },
  "pikachu": {
   "bytes": 432603,
@@ -5157,6 +6253,14 @@
   "originalStatic": [],
   "sha256": "dff02220666ec5119d7f7197be93f0b8335cd762aa2d61313522faa33b07cb72"
  },
+ "pikipek": {
+  "bytes": 890400,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/pikipek.dat",
+  "originalStatic": [],
+  "sha256": "522c7cd8c367771fdf11b3ff5599c25e43caad47186f1ba6f623add0d6c35005"
+ },
  "piloswine": {
   "bytes": 530843,
   "distinctShiny": true,
@@ -5181,6 +6285,14 @@
   "originalStatic": [],
   "sha256": "c3dfa2562a087b220f131413ae935d4397857092d1e25d1b87942f0941fee3ee"
  },
+ "pineco": {
+  "bytes": 965854,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/pineco.dat",
+  "originalStatic": [],
+  "sha256": "e201f0c43ab42b5bfa896d56afe6f8ff99950156eca18d7a537504f78a3b5daa"
+ },
  "pinsir": {
   "bytes": 613471,
   "distinctShiny": true,
@@ -5188,6 +6300,22 @@
   "file": "pokemon/pinsir.dat",
   "originalStatic": [],
   "sha256": "2a30c253a849689a157064cc74447cc2dbc979f3cedbbb4d4a86bbc03c62ad41"
+ },
+ "piplup": {
+  "bytes": 885366,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/piplup.dat",
+  "originalStatic": [],
+  "sha256": "3b1cfae8a76e9b821df007052b878143e245ffa5cf4a09783d43bb61443e0da4"
+ },
+ "plusle": {
+  "bytes": 917627,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/plusle.dat",
+  "originalStatic": [],
+  "sha256": "802306050b068766aef979f61ed91b45f0ed84f5eb593dcc62f693aef0896ea1"
  },
  "poipole": {
   "bytes": 408507,
@@ -5285,6 +6413,14 @@
   "originalStatic": [],
   "sha256": "c115003f4fb63338ea91e553488d4842b6391d5d893d00e4136041e5f7276a23"
  },
+ "poochyena": {
+  "bytes": 1079111,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/poochyena.dat",
+  "originalStatic": [],
+  "sha256": "3a17b6cf965c53d6eda99d9f3fa6dcccbb135fcff63f139e7d422cae6d476fa7"
+ },
  "popplio": {
   "bytes": 444884,
   "distinctShiny": true,
@@ -5324,6 +6460,30 @@
   "file": "pokemon/primarina.dat",
   "originalStatic": [],
   "sha256": "8831f0b3e5b8405f36363204c7adf6030484859ec93b0c0ae0010c193926cc89"
+ },
+ "primeape": {
+  "bytes": 765155,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/primeape.dat",
+  "originalStatic": [],
+  "sha256": "984a8660f4cd68cbccc337a168b4f82a4c7e8c16db757dd7e54a7d6bbd613dd9"
+ },
+ "prinplup": {
+  "bytes": 806956,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/prinplup.dat",
+  "originalStatic": [],
+  "sha256": "8b2f6cb90024e427f662c29ef3ae15138c40e36c1019d140f340754d88e8f648"
+ },
+ "probopass": {
+  "bytes": 476745,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/probopass.dat",
+  "originalStatic": [],
+  "sha256": "7b932f3d4a93cd24a73c7ede7251f82bdde5d6c0786f402997b6687731361dda"
  },
  "psyduck": {
   "bytes": 548132,
@@ -5381,6 +6541,14 @@
   "originalStatic": [],
   "sha256": "3d317454ddeeacc0c12a878689245f477febf37f7f32920d424bd9ab8f5e8617"
  },
+ "pyroar": {
+  "bytes": 1288917,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/pyroar.dat",
+  "originalStatic": [],
+  "sha256": "a99fd687cbef01391da6e9000a8086f282b1b33596450583ec170fd4314ea1b3"
+ },
  "pyukumuku": {
   "bytes": 210340,
   "distinctShiny": true,
@@ -5429,6 +6597,22 @@
   "originalStatic": [],
   "sha256": "e9b297a8970e6e4f03bbae6607b51e787fd827dfed6e9d1068ed8cc9d9033700"
  },
+ "quilava": {
+  "bytes": 747390,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/quilava.dat",
+  "originalStatic": [],
+  "sha256": "acd2a99e935b4445ffca11be630ca06f24e9d6e3d854d083604a135c887756c3"
+ },
+ "quilladin": {
+  "bytes": 915798,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/quilladin.dat",
+  "originalStatic": [],
+  "sha256": "3c69746af57415851aaa9bf90f3cf07ace8c654453bfeb61e6d3c1254cde4ba7"
+ },
  "qwilfish": {
   "bytes": 341715,
   "distinctShiny": true,
@@ -5436,6 +6620,14 @@
   "file": "pokemon/qwilfish.dat",
   "originalStatic": [],
   "sha256": "6d872853e07a4c30259016115e9fd8c7b2569977f12406e136bff3b4c5e7e31e"
+ },
+ "qwilfish-hisui": {
+  "bytes": 542102,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/qwilfish-hisui.dat",
+  "originalStatic": [],
+  "sha256": "b3f2d2fc09d2c47b8c77373519408e859d4a227882ea376becf4e61864364d31"
  },
  "raboot": {
   "bytes": 657919,
@@ -5500,6 +6692,14 @@
   "file": "pokemon/ralts.dat",
   "originalStatic": [],
   "sha256": "02d3097a0c2ef4cf745b9d63258f06fdeaa622250e49a81c5c2a1c2d1d01cff4"
+ },
+ "rampardos": {
+  "bytes": 960629,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/rampardos.dat",
+  "originalStatic": [],
+  "sha256": "c6ad042c33213122bf994ece14f6bc35cf52e4e3df7c71bfc4a93dc948dc2944"
  },
  "rapidash": {
   "bytes": 1084513,
@@ -5885,6 +7085,22 @@
   "originalStatic": [],
   "sha256": "51484de24f6818c1c86d00450a1d5c9a7970e706fff4c7b404d73e8644f7ef3b"
  },
+ "samurott": {
+  "bytes": 1250105,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/samurott.dat",
+  "originalStatic": [],
+  "sha256": "d610563516e2593cd01894a4ab0d60c95d51a6ca48d2c26cec67946b79ca2eb5"
+ },
+ "samurott-hisui": {
+  "bytes": 1345888,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/samurott-hisui.dat",
+  "originalStatic": [],
+  "sha256": "808b5d08dfa2632da14c892d44891e609e37871f0268125cb4787df8c5d52baf"
+ },
  "sandaconda": {
   "bytes": 578589,
   "distinctShiny": true,
@@ -5964,6 +7180,22 @@
   "file": "pokemon/sawk.dat",
   "originalStatic": [],
   "sha256": "f2f7daa1566eabb5ab78ab1e38aafc429bd520075c89f27b639b500872b576b0"
+ },
+ "sawsbuck": {
+  "bytes": 1293510,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/sawsbuck.dat",
+  "originalStatic": [],
+  "sha256": "6b72d2d2405df8655bb1b73afe82468dfde8f33de1321347a2c4e787889bdf9b"
+ },
+ "scatterbug": {
+  "bytes": 927327,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/scatterbug.dat",
+  "originalStatic": [],
+  "sha256": "8c06fa537605689c26890054622e333fb8cee9c9f51d326386f06070ddc9c2a8"
  },
  "sceptile": {
   "bytes": 932461,
@@ -6093,6 +7325,14 @@
   "originalStatic": [],
   "sha256": "b0a86dbddf98a234af293eab51174c4fe77cd398114803c401624b30ec971b1d"
  },
+ "seel": {
+  "bytes": 761641,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/seel.dat",
+  "originalStatic": [],
+  "sha256": "0ecbd3ff37cc0f9f5f8256e16571e2aac854aa5a90c02d7ab63715d5335089f0"
+ },
  "seismitoad": {
   "bytes": 428736,
   "distinctShiny": true,
@@ -6101,6 +7341,46 @@
   "originalStatic": [],
   "sha256": "b902f42698c9714cace535f6084ca0fdf03032ec4a48b7bbf83e595ade634159"
  },
+ "sentret": {
+  "bytes": 722135,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/sentret.dat",
+  "originalStatic": [],
+  "sha256": "21dd39f00d92732639c62aa9bf9ba5b5863eeda2b56d5c9cf2688fd194612762"
+ },
+ "serperior": {
+  "bytes": 975724,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/serperior.dat",
+  "originalStatic": [],
+  "sha256": "c3c1cc793fd634070f45e76cd04b2a8f89746218420619e75ec47e982129547b"
+ },
+ "servine": {
+  "bytes": 852966,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/servine.dat",
+  "originalStatic": [],
+  "sha256": "c07370abae9690095e1bb66bd5be70137d279b16de57fd4c3d4eea3578816998"
+ },
+ "seviper": {
+  "bytes": 919716,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/seviper.dat",
+  "originalStatic": [],
+  "sha256": "5e64dbee91335dc68ac023b438d66a434716009f6d1f404f5f133c90f48541a0"
+ },
+ "sewaddle": {
+  "bytes": 800749,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/sewaddle.dat",
+  "originalStatic": [],
+  "sha256": "b6894b531b264c43e96923d2a6f1a22e68295ec0eaa52c2aa84e3ccdf1cb44c7"
+ },
  "sharpedo": {
   "bytes": 370830,
   "distinctShiny": true,
@@ -6108,6 +7388,14 @@
   "file": "pokemon/sharpedo.dat",
   "originalStatic": [],
   "sha256": "cc8b60507ca23d2b678de7fd0b33c2cb2c262e4696f6330dbfdb1208013bcea1"
+ },
+ "shaymin": {
+  "bytes": 1513175,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/shaymin.dat",
+  "originalStatic": [],
+  "sha256": "f03cacf4bd942ffc58fac470771392a9d2df65115f8361b4a194abcabc34b2db"
  },
  "shedinja": {
   "bytes": 295316,
@@ -6157,6 +7445,14 @@
   "originalStatic": [],
   "sha256": "45690c5eef0804d54503ca39ed8ff912984b0ce1e451d61b093b1867d13a1dd7"
  },
+ "shieldon": {
+  "bytes": 641055,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/shieldon.dat",
+  "originalStatic": [],
+  "sha256": "993afd4c383c96e6a906a5d17b624d2b1dd26167dab004d9a7f9360f69537966"
+ },
  "shiftry": {
   "bytes": 615252,
   "distinctShiny": true,
@@ -6205,6 +7501,14 @@
   "originalStatic": [],
   "sha256": "f84d835e6cc2b7dc5da299860d3023825e0d77e35168455ddaf2249ac359b71e"
  },
+ "shroomish": {
+  "bytes": 764150,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/shroomish.dat",
+  "originalStatic": [],
+  "sha256": "9b2ce9a47d400c007bbfa5fc39e19afc1ceacd50a7b5df42305ffc3dc9e37223"
+ },
  "shuckle": {
   "bytes": 504283,
   "distinctShiny": true,
@@ -6212,6 +7516,14 @@
   "file": "pokemon/shuckle.dat",
   "originalStatic": [],
   "sha256": "87a0980c142fcc1157a4d042bbc4b5027d49f186fe32d7f25a29b00bfa5c542f"
+ },
+ "shuppet": {
+  "bytes": 900347,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/shuppet.dat",
+  "originalStatic": [],
+  "sha256": "6a36e8df9242a0cb0cbcb5c1d2d59bdd48c8dea2ac72316fcceba93e5b4411a9"
  },
  "sigilyph": {
   "bytes": 590307,
@@ -6437,6 +7749,22 @@
   "originalStatic": [],
   "sha256": "c55d6fba9c4a1e98e92419c524f13b7b0c438e035e29eff6e08d7c7e0baf1046"
  },
+ "skiddo": {
+  "bytes": 1155483,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/skiddo.dat",
+  "originalStatic": [],
+  "sha256": "14fb83f608f522e8bc2fa99fc2ad115c275c05d3d2178f83311637596cb5bd8c"
+ },
+ "skiploom": {
+  "bytes": 598651,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/skiploom.dat",
+  "originalStatic": [],
+  "sha256": "ebf4cde17f2733f1cdd6ed7340b02b0ce6814de308d565b4685e2e3d40102042"
+ },
  "skorupi": {
   "bytes": 504801,
   "distinctShiny": true,
@@ -6469,6 +7797,22 @@
   "originalStatic": [],
   "sha256": "0fca8e2843fea47387b782d5a5b26f3d4bf127cae6c4429f13f9ffcda9bf0836"
  },
+ "slaking": {
+  "bytes": 1264569,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/slaking.dat",
+  "originalStatic": [],
+  "sha256": "ecb33fbe5615b72a9c44c36d554ff7cf7f59b0be28f1e880f9df04729cf8ed2c"
+ },
+ "slakoth": {
+  "bytes": 1008745,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/slakoth.dat",
+  "originalStatic": [],
+  "sha256": "6699a2b03b9a1dc0e7b49df6b4084a9e919f8c241376b63d58b3705d335f4112"
+ },
  "sliggoo": {
   "bytes": 632008,
   "distinctShiny": true,
@@ -6476,6 +7820,14 @@
   "file": "pokemon/sliggoo.dat",
   "originalStatic": [],
   "sha256": "a8d91440509a8428abef35a1a488e26bf05cacccfe25a582f1a591e8fb966c03"
+ },
+ "sliggoo-hisui": {
+  "bytes": 760962,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/sliggoo-hisui.dat",
+  "originalStatic": [],
+  "sha256": "b4c543c31aeec46e25310498874b0b29d53082baf251e30d52b1bf440b323e22"
  },
  "slitherwing": {
   "bytes": 2042778,
@@ -6533,6 +7885,14 @@
   "originalStatic": [],
   "sha256": "c41ba191c4831d994a16e1417fdd915c24eede62720c0d5dc59cdcb99a85cd7c"
  },
+ "slugma": {
+  "bytes": 873803,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/slugma.dat",
+  "originalStatic": [],
+  "sha256": "d988986aed5fb9605d27d97fcc5562a32ec48f19b781a5282e1810568cd1ec47"
+ },
  "slurpuff": {
   "bytes": 358433,
   "distinctShiny": true,
@@ -6540,6 +7900,14 @@
   "file": "pokemon/slurpuff.dat",
   "originalStatic": [],
   "sha256": "1f4d065e918e749de1a2044e3aee4027163306f856aeeef8d8ab4f700d5422b1"
+ },
+ "smeargle": {
+  "bytes": 965330,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/smeargle.dat",
+  "originalStatic": [],
+  "sha256": "0860252bf9dc9775e224d91097249517a865207062417c836c94c68ecddc6696"
  },
  "smoliv": {
   "bytes": 690983,
@@ -6572,6 +7940,30 @@
   "file": "pokemon/sneasel-f.dat",
   "originalStatic": [],
   "sha256": "28a94d899fe5b39120299d086099c7b05550bcb0ef299fb61d8282f9ffe7845a"
+ },
+ "sneasel-hisui": {
+  "bytes": 1052678,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/sneasel-hisui.dat",
+  "originalStatic": [],
+  "sha256": "75466ad7accb31d84b8d75dc27210c7ac484d0dac2cd4d586fe21a9f5b767038"
+ },
+ "sneasler": {
+  "bytes": 1180446,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/sneasler.dat",
+  "originalStatic": [],
+  "sha256": "ffbf73bac41c7cd732e4714384ad9f95e76b082c7c0135d9b0dcdd60bb940aa5"
+ },
+ "snivy": {
+  "bytes": 746498,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/snivy.dat",
+  "originalStatic": [],
+  "sha256": "1b427321e7183c7e1fd36628039e8c2c332dcdd6443285a3078a5e7e7128227b"
  },
  "snom": {
   "bytes": 259045,
@@ -6621,6 +8013,14 @@
   "originalStatic": [],
   "sha256": "6e70fc3c61154fb8a72a697dd5d917a1c7162c058892a82250d04ec7911fc8b3"
  },
+ "snubbull": {
+  "bytes": 974629,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/snubbull.dat",
+  "originalStatic": [],
+  "sha256": "b29a08996e7ac070d1f6ea498b30b57a35fc8a8ec1821d4f7c61c70d09441eb8"
+ },
  "sobble": {
   "bytes": 538308,
   "distinctShiny": true,
@@ -6661,6 +8061,14 @@
   "originalStatic": [],
   "sha256": "d4b6c55ca9b84ee6801eeee69b833ae183c806b07e99a97b0a045efcb0dabd64"
  },
+ "spewpa": {
+  "bytes": 800576,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/spewpa.dat",
+  "originalStatic": [],
+  "sha256": "969a238f14940e30d2011b8d25952701fc6346bc442708e8d6eed57938a0b64f"
+ },
  "spheal": {
   "bytes": 399552,
   "distinctShiny": true,
@@ -6677,6 +8085,14 @@
   "originalStatic": [],
   "sha256": "968439e4b6ab9a55d28c6d3731eb0fbbcb81d9b0324fadecabb93849fd6dcb01"
  },
+ "spinarak": {
+  "bytes": 640872,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/spinarak.dat",
+  "originalStatic": [],
+  "sha256": "b45fbcb101f9230c49fb574e4e8bf7c53bbd02022c3bef545b6768a1191a1a97"
+ },
  "spiritomb": {
   "bytes": 554614,
   "distinctShiny": true,
@@ -6684,6 +8100,14 @@
   "file": "pokemon/spiritomb.dat",
   "originalStatic": [],
   "sha256": "581a32a870a72465c4f3a43b6f36bfda4f119254ed17e6707401536f63041be9"
+ },
+ "spoink": {
+  "bytes": 331667,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/spoink.dat",
+  "originalStatic": [],
+  "sha256": "eef352194db176d46ebe6cc63923bc0f8278897031665e17d3347b332362eb4e"
  },
  "sprigatito": {
   "bytes": 1288793,
@@ -6724,6 +8148,38 @@
   "file": "pokemon/stakataka.dat",
   "originalStatic": [],
   "sha256": "8cfe7f253d3ce84aa3173b410bcf8b622473e97b0f3005928dcdcf0a41c2daa5"
+ },
+ "stantler": {
+  "bytes": 973081,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/stantler.dat",
+  "originalStatic": [],
+  "sha256": "71f2ee9ae061a52470242912ec7b20650e39cb3a6656cf061b740386fae58b2e"
+ },
+ "staraptor": {
+  "bytes": 1188482,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/staraptor.dat",
+  "originalStatic": [],
+  "sha256": "95c76816ec4bf57ac60137ee4172ed943f6604ab577960813028f66968dd900d"
+ },
+ "staravia": {
+  "bytes": 961804,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/staravia.dat",
+  "originalStatic": [],
+  "sha256": "bc8ea7d50cc6860f07556eae6c8ea1e7dc849f4ab51c041cc08328deba713c2b"
+ },
+ "starly": {
+  "bytes": 824881,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/starly.dat",
+  "originalStatic": [],
+  "sha256": "fd16d698ffd7443443339b6c2595b239822e1a92c7f43c9e2d674e4dd1c6150c"
  },
  "starmie": {
   "bytes": 499969,
@@ -6837,6 +8293,30 @@
   "originalStatic": [],
   "sha256": "a7381463a77f7746bb47f9be749298f2950adf04195f29e64e876dd446c39432"
  },
+ "sunflora": {
+  "bytes": 1278256,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/sunflora.dat",
+  "originalStatic": [],
+  "sha256": "6e669768a1b51e00cf63b0cc19d5009996d3ac9c046c38d6c635ead1cc692e65"
+ },
+ "sunkern": {
+  "bytes": 642519,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/sunkern.dat",
+  "originalStatic": [],
+  "sha256": "e127756e1b12eb118e5a3fa8adc8aae17d2e3708e39469ab5d759ff87d94a5b7"
+ },
+ "surskit": {
+  "bytes": 616770,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/surskit.dat",
+  "originalStatic": [],
+  "sha256": "732516cb1f44da900077d90e807b2696b2dcd5477013090cfe5345bba06c6d5b"
+ },
  "swablu": {
   "bytes": 616970,
   "distinctShiny": true,
@@ -6845,6 +8325,22 @@
   "originalStatic": [],
   "sha256": "9bf192b18421ab7f020e23ce336d5c7e859a25ce68bd6fcff09e2be4c6fe30e3"
  },
+ "swadloon": {
+  "bytes": 735814,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/swadloon.dat",
+  "originalStatic": [],
+  "sha256": "d69e0c1415b820498fdb2d7ea55354db7d39da231b1716dec3ec79de2b766ed9"
+ },
+ "swalot": {
+  "bytes": 769449,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/swalot.dat",
+  "originalStatic": [],
+  "sha256": "59960cd01bac9e9b2502e95418c4f55d647f1b91ffeb50ce3386ec7ab038268c"
+ },
  "swampert": {
   "bytes": 595320,
   "distinctShiny": true,
@@ -6852,6 +8348,14 @@
   "file": "pokemon/swampert.dat",
   "originalStatic": [],
   "sha256": "b444471696e20e265740eebb58205cf8eeb285cdde24cd845e512422de7eb79f"
+ },
+ "swanna": {
+  "bytes": 1076634,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/swanna.dat",
+  "originalStatic": [],
+  "sha256": "402f676d85da5368cbec788e9f637733f523899caf89b37f7ad4cde3dbead7a4"
  },
  "swinub": {
   "bytes": 392224,
@@ -6989,6 +8493,14 @@
   "originalStatic": [],
   "sha256": "96ac905d1c134d355c2f7bbca54b1ffc16711bcf02b5f40ea127857442a7718f"
  },
+ "teddiursa": {
+  "bytes": 773212,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/teddiursa.dat",
+  "originalStatic": [],
+  "sha256": "6fa7c5bdd34e5cb74d5dcfa6713f95968ff99e8315b398cd3cba6049c47019e6"
+ },
  "tentacool": {
   "bytes": 520297,
   "distinctShiny": true,
@@ -7004,6 +8516,14 @@
   "file": "pokemon/tentacruel.dat",
   "originalStatic": [],
   "sha256": "34cdbf4d1f3e0b25aa981b78ed0d3f44bb7b31883dc43ab92c17744734d795a1"
+ },
+ "tepig": {
+  "bytes": 807689,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/tepig.dat",
+  "originalStatic": [],
+  "sha256": "645a7c9730774a0d86d9a3a2fcdfb1f55c58f491794c76c1a95c7580d8c099ad"
  },
  "terapagos": {
   "bytes": 992829,
@@ -7221,6 +8741,30 @@
   "originalStatic": [],
   "sha256": "365729cae66cb013fe2cfde8fd40db5ee27ae7d0bc9ace72f97ae8404b4b2d16"
  },
+ "torterra": {
+  "bytes": 1149197,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/torterra.dat",
+  "originalStatic": [],
+  "sha256": "e6a9eeda560fb95e9f1820b1730325687bdbe5685d1516d791d8b13cdc37ce7c"
+ },
+ "totodile": {
+  "bytes": 632951,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/totodile.dat",
+  "originalStatic": [],
+  "sha256": "221ab7f5d1bf59c530777d6fa3709188ecc894aeba86dcc582ffe341cd986f80"
+ },
+ "toucannon": {
+  "bytes": 722711,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/toucannon.dat",
+  "originalStatic": [],
+  "sha256": "69a680a6ba879f1623c7bc8dae3d5fc61a262fb326492a8d2b65a1867f834678"
+ },
  "toxapex": {
   "bytes": 882220,
   "distinctShiny": true,
@@ -7309,6 +8853,14 @@
   "originalStatic": [],
   "sha256": "fc20f70428a85f803a3554803bd4a99e601411c1c77a2494e5ffd75a9fb534ed"
  },
+ "tropius": {
+  "bytes": 1223668,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/tropius.dat",
+  "originalStatic": [],
+  "sha256": "43e6516f86668b1eaa442258b76c4efedf8af393fb8e7cecd7a5306dd8768bb7"
+ },
  "trubbish": {
   "bytes": 624907,
   "distinctShiny": true,
@@ -7316,6 +8868,14 @@
   "file": "pokemon/trubbish.dat",
   "originalStatic": [],
   "sha256": "ac578756f092904284f70db71e732b55e1bf7535c0d7c62fd478bf44241487af"
+ },
+ "trumbeak": {
+  "bytes": 906108,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/trumbeak.dat",
+  "originalStatic": [],
+  "sha256": "28fa4e1ebf5531646e7d2b905e318a3f433349707593813cfb767884426285e8"
  },
  "tsareena": {
   "bytes": 674960,
@@ -7333,6 +8893,14 @@
   "originalStatic": [],
   "sha256": "bc3ee727bdfd4b32ddd4c749d788cc88ba2c4f0c767e15ef128dd1e88c9cc646"
  },
+ "turtwig": {
+  "bytes": 710309,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/turtwig.dat",
+  "originalStatic": [],
+  "sha256": "5d1db9d0f4e0b12981ce1223d5f0d4b12c503cc1b15291ee2013cb09edeb1e7f"
+ },
  "tympole": {
   "bytes": 268945,
   "distinctShiny": true,
@@ -7341,6 +8909,14 @@
   "originalStatic": [],
   "sha256": "f6db0fd6b14b88e5927e9dd8383562f3dc27ebab86a6c135ef7053a573a4265b"
  },
+ "tynamo": {
+  "bytes": 449447,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/tynamo.dat",
+  "originalStatic": [],
+  "sha256": "7abe8d330c80223ffb5c57ac4555b9ee23d893821f7192f64f81775e80b16d8e"
+ },
  "typenull": {
   "bytes": 842892,
   "distinctShiny": true,
@@ -7348,6 +8924,22 @@
   "file": "pokemon/typenull.dat",
   "originalStatic": [],
   "sha256": "45f45fde65fb8c45f6e668f4aa442dfe6200dd0d86003f3ca4bfcf2be2d0d86c"
+ },
+ "typhlosion": {
+  "bytes": 869462,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/typhlosion.dat",
+  "originalStatic": [],
+  "sha256": "6206aa236e723302aa6aa20f6f1589edc7fb2f8620071493f3060eb34aaa91c3"
+ },
+ "typhlosion-hisui": {
+  "bytes": 1501226,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/typhlosion-hisui.dat",
+  "originalStatic": [],
+  "sha256": "a8a27c67710e4e28ae339dfc4b7197ab70db21e2648b47f3f5c595af9e6292f9"
  },
  "tyranitar": {
   "bytes": 554687,
@@ -7404,6 +8996,22 @@
   "file": "pokemon/unfezant-f.dat",
   "originalStatic": [],
   "sha256": "5a49d98db9013cc93629b03d17d5e6ae5549100dd0b1769a790901578842c919"
+ },
+ "ursaluna": {
+  "bytes": 1218369,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/ursaluna.dat",
+  "originalStatic": [],
+  "sha256": "22faa1927e553a89d16a2e029c119ccb0eb1fa35ce44bb4fe6018d9a8d84d387"
+ },
+ "ursaring": {
+  "bytes": 1145014,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/ursaring.dat",
+  "originalStatic": [],
+  "sha256": "a7a631531e4ad3a6d3a70c4107e55483894d57c61998a807959a3367370e4084"
  },
  "urshifu": {
   "bytes": 1118790,
@@ -7501,6 +9109,22 @@
   "originalStatic": [],
   "sha256": "528a87babdcad60f1428ec97a9619e3305b9b24d69879e9bdcd054ce6d42c295"
  },
+ "venomoth": {
+  "bytes": 981394,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/venomoth.dat",
+  "originalStatic": [],
+  "sha256": "ee7a86daec4ac6abb1db1aab733da12820eb19979500003c6c65a31f7c4c7f2a"
+ },
+ "venonat": {
+  "bytes": 1262137,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/venonat.dat",
+  "originalStatic": [],
+  "sha256": "94018cbdfa0c76848352b8b75912dd8f0d9537deab1a592b92fe65646ed56e7a"
+ },
  "venusaur": {
   "bytes": 663781,
   "distinctShiny": true,
@@ -7549,6 +9173,22 @@
   "originalStatic": [],
   "sha256": "79c59b3dc2528d02870883e018227c9c8ecfe3d7a16f0ff5d3a33522c101dcd1"
  },
+ "victreebel": {
+  "bytes": 1018460,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/victreebel.dat",
+  "originalStatic": [],
+  "sha256": "26157ddc739cd764b89b085ca2c6621cc56f863ace4d3106c30bc95c496b90a6"
+ },
+ "vigoroth": {
+  "bytes": 915445,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/vigoroth.dat",
+  "originalStatic": [],
+  "sha256": "dab48ef6d905c18dcc9f34a420066a71c3b1b97b6b6eb987add2a9d532a278ea"
+ },
  "vikavolt": {
   "bytes": 598297,
   "distinctShiny": true,
@@ -7581,6 +9221,22 @@
   "originalStatic": [],
   "sha256": "e7d07d80b4d87101e924b178a73f135ea401a862ce0f98bef795b22e2235df8b"
  },
+ "vivillon": {
+  "bytes": 637556,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/vivillon.dat",
+  "originalStatic": [],
+  "sha256": "92c29bdb37180f2cb6c267769177fd995c85d75951c28bbdedea27b5067b4d7d"
+ },
+ "volbeat": {
+  "bytes": 987585,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/volbeat.dat",
+  "originalStatic": [],
+  "sha256": "d0a33a246939bdc3136ac1b02bc4c803f1b08bfb3fb992e2fe7b17ec2cc1c623"
+ },
  "volcanion": {
   "bytes": 575737,
   "distinctShiny": true,
@@ -7596,6 +9252,22 @@
   "file": "pokemon/volcarona.dat",
   "originalStatic": [],
   "sha256": "330dea0cf9641fbabbb43cce304d5cdaa83e674a7ac20ce0ad61b6478bd96bfa"
+ },
+ "voltorb": {
+  "bytes": 290149,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/voltorb.dat",
+  "originalStatic": [],
+  "sha256": "271796533d54d6fa7ee1edecc39265d3a8e20daf30b90a52f35b4b80a2e6763e"
+ },
+ "voltorb-hisui": {
+  "bytes": 234537,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/voltorb-hisui.dat",
+  "originalStatic": [],
+  "sha256": "4b7eb49308e6e6bf98020b90abada44c71fbf8294f7ac0493d09b31788bbd88d"
  },
  "vullaby": {
   "bytes": 444299,
@@ -7684,6 +9356,14 @@
   "file": "pokemon/weavile-f.dat",
   "originalStatic": [],
   "sha256": "b3fe6d34dea752592951d45912974dc646b63bda180c4f299d21ef9410203224"
+ },
+ "weepinbell": {
+  "bytes": 618438,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/weepinbell.dat",
+  "originalStatic": [],
+  "sha256": "3ff2b67ac2a4b8c15c99a1113b54dc961dd9a354f112ba57f5963c16fb93fe4c"
  },
  "weezing": {
   "bytes": 301426,
@@ -7843,6 +9523,14 @@
   "originalStatic": [],
   "sha256": "c63b289c5966b49d901a783d65e35fa5c2a24b070a04196a937a01bd526f76c8"
  },
+ "wooper-paldea": {
+  "bytes": 500495,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/wooper-paldea.dat",
+  "originalStatic": [],
+  "sha256": "8fabc17ac79012f7b9cc57d069ade63c04a15ca785ba1000c6c26c12d3440f69"
+ },
  "wugtrio": {
   "bytes": 807262,
   "distinctShiny": true,
@@ -7858,6 +9546,14 @@
   "file": "pokemon/wynaut.dat",
   "originalStatic": [],
   "sha256": "b2928d93cf790c354715ccadadee07c42e6235aaec394341c358e524931f8b81"
+ },
+ "wyrdeer": {
+  "bytes": 984701,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/wyrdeer.dat",
+  "originalStatic": [],
+  "sha256": "4fd7d7d33c6a1cccbe53332f48247395607d77f04860e9acc26667245ddea162"
  },
  "xatu": {
   "bytes": 550913,
@@ -7915,6 +9611,30 @@
   "originalStatic": [],
   "sha256": "516cac967b59c242d653a323b22a435176568e221b2b103579297adac8e47801"
  },
+ "yanma": {
+  "bytes": 727773,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/yanma.dat",
+  "originalStatic": [],
+  "sha256": "58e65e482aff5b85076353b81c5b8b72cc557a10bb6e3243d06b6fd12642a6ac"
+ },
+ "yanmega": {
+  "bytes": 901641,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/yanmega.dat",
+  "originalStatic": [],
+  "sha256": "95a4364e922fc4468e6dc2e00b8762f5d7c85a0c9ac6d91076280a8b345110d6"
+ },
+ "yungoos": {
+  "bytes": 964475,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/yungoos.dat",
+  "originalStatic": [],
+  "sha256": "3c29037d26aaf8accf4917dea502ab0909e2f4d40134a1dccd6570bc5df9d121"
+ },
  "yveltal": {
   "bytes": 1031957,
   "distinctShiny": true,
@@ -7959,6 +9679,14 @@
   "originalStatic": [],
   "sha256": "82ad4273565914b1b861cb13e1274a75ba45988c5d205d3fbcb65e423f60da05"
  },
+ "zangoose": {
+  "bytes": 1035530,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/zangoose.dat",
+  "originalStatic": [],
+  "sha256": "414077ac101bf95ea7372de133ddb3e530cfad0d399889158a1c9c59824d3bb5"
+ },
  "zapdos": {
   "bytes": 648675,
   "distinctShiny": true,
@@ -7990,6 +9718,14 @@
   "file": "pokemon/zarude-dada.dat",
   "originalStatic": [],
   "sha256": "f3aa6894d402ce5fafea554c1a1adb3eef13e338d971809d9cff73904bbeb989"
+ },
+ "zebstrika": {
+  "bytes": 1085493,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/zebstrika.dat",
+  "originalStatic": [],
+  "sha256": "327aff37003e6ff5ec747713cab87119fbd08aec8a9c98925e0de06c3795ad54"
  },
  "zekrom": {
   "bytes": 786236,
@@ -8031,6 +9767,14 @@
   "originalStatic": [],
   "sha256": "305dd67a8c670d74277d31f3673050dacd81ef4d0e09f8b58baf5b7ae6e64d85"
  },
+ "zoroark-hisui": {
+  "bytes": 2789490,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/zoroark-hisui.dat",
+  "originalStatic": [],
+  "sha256": "ca1ca817b93a9270e4880b7e478a2a73bb52f01188959ba1703abcd9ec36703e"
+ },
  "zorua": {
   "bytes": 435581,
   "distinctShiny": true,
@@ -8038,6 +9782,14 @@
   "file": "pokemon/zorua.dat",
   "originalStatic": [],
   "sha256": "23d6e420d9ed7f410bb63e14f4244209ce4c65a47c870b138816fee0db75c6a7"
+ },
+ "zorua-hisui": {
+  "bytes": 1519935,
+  "distinctShiny": true,
+  "fallback": [],
+  "file": "pokemon/zorua-hisui.dat",
+  "originalStatic": [],
+  "sha256": "e0d989ea58bf1f17dde144869c9383c2aa4a35f49e80ffed0aef978005acd146"
  },
  "zubat": {
   "bytes": 445690,
